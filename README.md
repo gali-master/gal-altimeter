@@ -61,7 +61,7 @@ Frissítéskor az újat telepítsd a régire. Ha előbb törlöd a régit, a let
 <details>
 <summary><b>Lépések képekkel</b></summary>
 
-![Útmutató iPhone-hoz](iphone-utmutato.jpg)
+![Útmutató iPhone-hoz](GAL%20Altimeter%20iPhone%20utmutato.jpg)
 
 </details>
 
