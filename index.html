@@ -8244,7 +8244,7 @@ p{color:var(--t);margin:8px 2px;font-size:15px}.pre{white-space:pre-line;font-si
 <script>
 'use strict';
 // ---------- segédek ----------
-const VER='1.0',PI=Math.PI,rad=a=>a*PI/180,deg=a=>a*180/PI,norm=a=>((a%360)+360)%360,mod=(a,n)=>((a%n)+n)%n;
+const VER='1.1',PI=Math.PI,rad=a=>a*PI/180,deg=a=>a*180/PI,norm=a=>((a%360)+360)%360,mod=(a,n)=>((a%n)+n)%n;
 const mx=lon=>(lon+180)/360,my=lat=>{const s=Math.sin(rad(Math.max(-85.0511,Math.min(85.0511,lat))));return .5-Math.log((1+s)/(1-s))/(4*PI)};
 const lonOf=x=>x*360-180,latOf=y=>deg(Math.atan(Math.sinh(PI*(1-2*y)))),R=6371008.8;
 function dist(a,o,b,p){const f=rad(a),g=rad(b),s=Math.sin((g-f)/2),t=Math.sin(rad(p-o)/2);return 2*R*Math.asin(Math.min(1,Math.sqrt(s*s+Math.cos(f)*Math.cos(g)*t*t)))}
@@ -8534,9 +8534,9 @@ function mapsP(){open('TÉRKÉPEK',menu);I('A világtérkép az appban van. A r�
 function areaP(a){open(a.n,mapsP);if(!a.done)B('LETÖLTÉS FOLYTATÁSA',()=>{download(a);setTimeout(mapsP,250)});B('MUTASD A TÉRKÉPEN',()=>{V.follow=false;V.cx=mx(a.lon);V.cy=my(a.lat);V.z=12;if(mode===0)mode=1,look();close()});B('TÖRLÉS',()=>ask('TÖRLÖD A TÉRKÉPET?',a.n+': a letöltött térkép törlődik a telefonról.','TÖRLÉS',async()=>{await delArea(a);mapsP()}))}
 // ---------- indulás ----------
 let swOk=false;const icon0=navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
-if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.serviceWorker.ready.then(()=>caches.open('gal-altimeter-10')).then(k=>k.match('./')).then(r=>{swOk=!!r}).catch(()=>{});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)toast('Új változat érkezett. Zárd be, és nyisd meg újra az appot.')})}
+if('serviceWorker'in navigator){const had=!!navigator.serviceWorker.controller;navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.serviceWorker.ready.then(()=>caches.open('gal-altimeter-11')).then(k=>k.match('./')).then(r=>{swOk=!!r}).catch(()=>{});navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had)toast('Új változat érkezett. Zárd be, és nyisd meg újra az appot.')})}
 addEventListener('resize',()=>{layout();draw()});for(const t of['gesturestart','gesturechange'])document.addEventListener(t,e=>e.preventDefault());document.addEventListener('touchmove',e=>{if(!e.target.closest('#body'))e.preventDefault()},{passive:false});
 (async()=>{look();try{await Promise.all([document.fonts.load('500 20px Saira'),document.fonts.load('600 20px Saira')])}catch(e){}layout();draw();gps();wake();await dbReady;if(E.rec&&db){const q=await readTrack(E.rec).catch(()=>[]);let p=null;for(const v of q){push(v[1],v[2],v[3],p?dist(p[1],p[2],v[1],v[2]):0);p=v}}await loadIndex();setTimeout(world,30);
-  if(!icon0&&/iPhone|iPad/.test(navigator.userAgent)){open('TELEPÍTÉS');I('Koppints a Megosztás gombra, majd a Főképernyőhöz adás pontra, és utána az új ikonról indítsd. Csak így működik megbízhatóan internet nélkül.');B('KIPRÓBÁLOM A BÖNGÉSZŐBEN',close)}})();
+  if(!icon0&&/iPhone|iPad/.test(navigator.userAgent)){open('ÍGY KERÜL A FŐKÉPERNYŐRE');I('Ezt az iPhone menüjében kell megcsinálni, ezen az oldalon nincs hozzá gomb:').className='hl';I('1.  Nyomd meg a Safari Megosztás ikonját: négyzet, belőle felfelé mutató nyíl. Ha nem látod, előbb a három pont ikont.\n\n2.  Görgess lejjebb a listában, és válaszd ezt: Főképernyőhöz adás.\n\n3.  Jobbra fent: Hozzáadás.\n\n4.  Zárd be a Safarit, és indítsd az új GAL Altimeter ikonról.').className='pre';B('MOST CSAK MEGNÉZEM, IKON NÉLKÜL',close)}})();
 
 </script></body></html>
