@@ -85,4 +85,12 @@ A helyzeted, a mentett pontjaid és az útjaid a telefonodon maradnak. A részle
 - Domborzat: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (Mapzen, AWS Open Data). A részletes forráslista az app Névjegy lapján van.
 - Betűtípus: Saira, SIL Open Font License 1.1
 
-A teljes forráskód a [forras.zip](forras.zip) fájlban van. Készítette: gali-master, a Claude segítségével.
+## Felhasználás
+
+Copyright (c) 2026 gali-master. **Minden jog fenntartva.**
+
+Az appot ingyen letöltheted és használhatod. A saját kód, a megjelenés és a képek másolása, módosítása, továbbterjesztése vagy más projektben való felhasználása csak a szerző előzetes engedélyével lehetséges. Ez nem érinti a fent felsorolt, más licencű részeket: azokra a saját feltételeik érvényesek.
+
+A Mapsforge forrása és az LGPL szerinti újraépítéshez szükséges fájlok: [mapsforge-lgpl.zip](mapsforge-lgpl.zip).
+
+Készítette: gali-master, a Claude segítségével.
