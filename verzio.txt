@@ -1,0 +1,5 @@
+5
+1.4
+0dba4d4107a7a4462a972214ed2b42ac9838c5a383531a788181cf53433cd8e2
+5960799
+Mentett utak összegzése: km, lépésszám és idő. Lépésszám a GYALOG képernyőn. Frissítés keresése az appból.

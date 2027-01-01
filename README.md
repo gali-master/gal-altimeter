@@ -23,7 +23,8 @@ Katonai műszerfal stílusú magasságmérő Androidra és iPhone-ra. Ingyenes, 
 
 - **Repülő:** magasság, sebesség, irány, emelkedés, és az úti célig hátralévő távolság és idő
 - **Autó:** sebesség, magasság és a megtett út magassági profilja
-- **Gyalog:** megtett út, összes emelkedés, és irány vissza a kiindulóponthoz
+- **Gyalog:** megtett út, lépésszám, összes emelkedés, és irány vissza a kiindulóponthoz
+- **Mentett utak:** hossz, lépésszám és idő a listában és a térképen is
 - **Horgász:** a horgászhely és az etetés helyének mentése iránnyal és távolsággal, napkelte, napnyugta, holdfázis, vörös éjszakai mód
 - **Külső hőmérséklet:** a magasságból számolt becslés, nem mérés
 - **Világtérkép** beépítve, országokkal, városokkal és domborzattal
@@ -37,7 +38,9 @@ Katonai műszerfal stílusú magasságmérő Androidra és iPhone-ra. Ingyenes, 
 | Részletes térkép | egész országok | kijelölt környék, egyszerre 20 x 20 vagy 40 x 40 km |
 | Szintvonalak | igen | igen |
 | Út rögzítése | kikapcsolt kijelzővel is | csak bekapcsolt kijelzővel |
+| Lépésszám | a telefon lépésszámlálójából, ha van és engedélyezed, különben becslés | becslés a megtett útból |
 | Mentés GPX-be | igen | igen |
+| Frissítés | szól, ha van új verzió, és egy gombbal letölti | magától, internetes megnyitáskor |
 | Légnyomásmérő | igen, ha van a telefonban | nem |
 | Pontos idő | GPS-ből | a telefon órájából |
 | GPS-jel | műholdak száma | pontosság méterben |
@@ -48,7 +51,7 @@ Katonai műszerfal stílusú magasságmérő Androidra és iPhone-ra. Ingyenes, 
 2. Ha a telefon kéri, engedélyezd a telepítést ebből a forrásból. Figyelmeztethet, mert az app nem a Play Áruházból jön.
 3. Indítsd el, és engedélyezd a **pontos** helyzetet.
 
-Frissítéskor az újat telepítsd a régire. Ha előbb törlöd a régit, a letöltött térképek és a mentett pontok is elvesznek.
+Az 1.4-es verziótól az app naponta egyszer megnézi a GitHubon, van-e újabb. Ha van, az **ÚJ VERZIÓ: LETÖLTÉS** gombbal letöltheted, a telepítést neked kell jóváhagynod. Régebbi verzióról az újat telepítsd a régire. Ha előbb törlöd a régit, a letöltött térképek és a mentett pontok is elvesznek.
 
 ## Telepítés iPhone-ra
 
@@ -75,7 +78,7 @@ Frissítéskor az újat telepítsd a régire. Ha előbb törlöd a régit, a let
 
 Az app tájékoztató műszer. Navigációra, repülésvezetésre és életvédelmi célra nem használható.
 
-A helyzeted, a mentett pontjaid és az útjaid a telefonodon maradnak. A részletes térkép letöltésekor a térképszolgáltatók látják, melyik országot vagy környéket kéred.
+A helyzeted, a mentett pontjaid és az útjaid a telefonodon maradnak. A részletes térkép letöltésekor a térképszolgáltatók látják, melyik országot vagy környéket kéred. Frissítés keresésekor a GitHub annyit lát, mint egy weboldal megnyitásakor.
 
 ## Források és licencek
 
