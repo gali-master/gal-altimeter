@@ -4,6 +4,8 @@
 
 Katonai műszerfal stílusú magasságmérő Androidra és iPhone-ra. Ingyenes, reklám és regisztráció nélkül.
 
+**[Letöltés](#letöltés)** · **[Támogatás](https://github.com/sponsors/gali-master)**
+
 *Offline GPS altimeter with maps for Android and iPhone. Hungarian user interface.*
 
 ![A GAL Altimeter Androidon](android.jpg)
@@ -87,6 +89,10 @@ A helyzeted, a mentett pontjaid és az útjaid a telefonodon maradnak. A részle
 - Világtérkép: [Natural Earth](https://www.naturalearthdata.com), közkincs
 - Domborzat: [Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (Mapzen, AWS Open Data). A részletes forráslista az app Névjegy lapján van.
 - Betűtípus: Saira, SIL Open Font License 1.1
+
+## Támogatás
+
+Az app ingyenes. Ha tetszik, a [GitHub Sponsors](https://github.com/sponsors/gali-master) oldalon támogathatod a fejlesztését. Köszönöm!
 
 ## Felhasználás
 
